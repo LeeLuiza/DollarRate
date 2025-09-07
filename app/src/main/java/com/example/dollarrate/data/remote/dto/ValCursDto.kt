@@ -5,9 +5,9 @@ import org.simpleframework.xml.ElementList
 import org.simpleframework.xml.Root
 
 @Root(name = "ValCurs", strict = false)
-data class ValCurs @JvmOverloads constructor(
+data class ValCursDto @JvmOverloads constructor(
     @field:Attribute(name = "ID")
-    var id: String = "",
+    var id: String = "R01235",
 
     @field:Attribute(name = "DateRange1")
     var dateRange1: String = "",
@@ -19,5 +19,5 @@ data class ValCurs @JvmOverloads constructor(
     var name: String = "",
 
     @field:ElementList(inline = true, name = "Record")
-    var records: MutableList<Record> = mutableListOf()
+    var records: MutableList<RecordDto> = mutableListOf()
 )

@@ -5,7 +5,7 @@ import org.simpleframework.xml.Element
 import org.simpleframework.xml.Root
 
 @Root(name = "Record", strict = false)
-data class Record @JvmOverloads constructor(
+data class RecordDto @JvmOverloads constructor(
     @field:Attribute(name = "Date")
     var date: String = "",
 

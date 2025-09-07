@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">DollarRate</string>
+    <string name="list_courses">List of courses</string>
+    <string name="set_threshold">Set a threshold</string>
+    <string name="enter_number">Enter a number</string>
+    <string name="repeat">Repeat</string>
+    <string name="ok">OK</string>
+    <string name="course">Course: </string>
+    <string name="date">Date: </string>
 </resources>

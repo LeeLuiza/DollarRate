@@ -74,4 +74,8 @@ dependencies {
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
     implementation (libs.androidx.hilt.navigation.compose)
+    implementation (libs.androidx.hilt.work)
+    kapt (libs.androidx.hilt.compiler)
+
+    implementation (libs.androidx.work.runtime.ktx)
 }
